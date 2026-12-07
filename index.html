@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TATIYO — Furniture with a legacy. Since 1974.</title>
+  <meta name="description" content="TATIYO crafts considered furniture with a legacy since 1974. Explore chairs, beds, console tables and more.">
+  <meta name="theme-color" content="#f5f1ea">
+  <!-- Social share (WhatsApp/Facebook). og:image mate full https URL joie – domain malya pachhi ahin umero:
+       <meta property="og:image" content="https://YOUR-DOMAIN/images/hero-lounge.jpg"> -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TATIYO">
+  <meta property="og:title" content="TATIYO — Furniture with a legacy. Since 1974.">
+  <meta property="og:description" content="TATIYO crafts considered furniture with a legacy since 1974. Explore chairs, beds, console tables and more.">
+  <!-- Favicon + home-screen icon (files: images/default-favicon-light.png, images/default-touch-icon.png) -->
+  <link rel="icon" href="images/default-favicon-light.png">
+  <link rel="apple-touch-icon" href="images/default-touch-icon.png">
+  <link rel="preload" as="image" href="images/hero-lounge.jpg">
+  <!-- Body font (Jost). Internet na hoy to system font use thay – site tuti nahi -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&display=swap"></noscript>
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="assets/site.css">
+  <!-- .js class = animations on. 3 sec ma site.js na chale to .no-anim lage ane badhu dekhay (failsafe) -->
+  <script>document.documentElement.className+=' js';setTimeout(function(){if(!window.__tatiyo)document.documentElement.className+=' no-anim'},3000)</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"TATIYO","slogan":"Furniture with a legacy.","foundingDate":"1974","email":"sales@tatiyo.com","telephone":"+919099016688"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<!-- ===== HEADER: logo + desktop nav + mobile burger ===== -->
+<header class="header header--over">
+  <a class="brand" href="index.html" aria-label="TATIYO – home">TATIYO</a>
+  <nav class="nav" aria-label="Main navigation">
+    <a href="collections/index.html">Collections</a><a href="our-story/index.html">Our Story</a><a href="craftsmanship/index.html">Craftsmanship</a><a href="journal/index.html">Journal</a>
+    <a class="nav__cta" href="contact/index.html">Enquire</a>
+  </nav>
+  <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+<!-- ===== MOBILE MENU (fullscreen, burger thi khule) ===== -->
+<div class="menu" aria-hidden="true">
+  <nav aria-label="Mobile navigation"><a class="menu__link" href="index.html"><span style="--i:0">Home</span></a><a class="menu__link" href="collections/index.html"><span style="--i:1">Collections</span></a><a class="menu__link" href="our-story/index.html"><span style="--i:2">Our Story</span></a><a class="menu__link" href="craftsmanship/index.html"><span style="--i:3">Craftsmanship</span></a><a class="menu__link" href="journal/index.html"><span style="--i:4">Journal</span></a><a class="menu__link" href="contact/index.html"><span style="--i:5">Contact</span></a></nav>
+  <p class="menu__foot">sales@tatiyo.com<br>+91 90990 16688</p>
+</div>
+
+<!-- ===== LOADER: logo intro animation (session ma ek j var; site.js hatavi dey chhe) ===== -->
+<div class="loader" aria-hidden="true">
+  <div class="loader__word"><span>T</span><span>A</span><span>T</span><span>I</span><span>Y</span><span>O</span></div>
+  <div class="loader__bar"><i></i></div>
+  <div class="loader__since">Since 1974</div>
+</div>
+
+<main id="main">
+
+<!-- ===== 1. HERO – full screen image (images/hero-lounge.jpg) + giant TATIYO word + headline ===== -->
+<section class="hero" id="top">
+  <div class="hero__media parallax" data-speed="0.12">
+    <img src="images/hero-lounge.jpg" alt="A sculptural walnut lounge chair in a sunlit stone interior" fetchpriority="high">
+  </div>
+  <div class="hero__word" data-split="chars" aria-hidden="true">TATIYO</div>
+  <div class="hero__badge">Est. 1974 &nbsp;·&nbsp; India</div>
+  <div class="hero__inner">
+    <div>
+      <h1 data-split>Furniture with a<br>legacy.</h1>
+      <p class="hero__sub reveal" data-delay="500">An enduring journey since 1974.</p>
+    </div>
+    <div class="hero__actions reveal" data-delay="700">
+      <a class="btn btn--light" href="collections/index.html">Explore the collections <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6"/></svg></a>
+      <a class="scroll-cue" href="#discover"><i></i>Scroll to discover</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 2. MARQUEE – scrolling words (content 2x duplicate = seamless loop) ===== -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span class="marquee__item">Furniture with a legacy</span><span class="marquee__item">Since 1974</span><span class="marquee__item">Considered design</span><span class="marquee__item">Enduring presence</span><span class="marquee__item">Furniture with a legacy</span><span class="marquee__item">Since 1974</span><span class="marquee__item">Considered design</span><span class="marquee__item">Enduring presence</span>
+  </div>
+</div>
+
+<!-- ===== 3. INTRO – statement + 2 overlapping images (room-light.jpg, chair-detail.jpg) ===== -->
+<section class="section" id="discover">
+  <div class="container intro">
+    <div class="intro__text">
+      <div class="eyebrow reveal">The world of TATIYO</div>
+      <h2 data-split>Considered design.<br>Enduring presence.</h2>
+      <p class="lead reveal" data-delay="200">Furniture shaped by a legacy of craftsmanship since 1974. Discover thoughtfully designed pieces for the spaces we live in.</p>
+      <a class="link-arrow reveal" data-delay="300" href="our-story/index.html">Read our story <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="intro__images">
+      <div class="media reveal-img"><img class="parallax" data-speed="0.07" src="images/room-light.jpg" alt="Warm light entering a quiet stone room" loading="lazy" decoding="async"></div>
+      <div class="media reveal-img" data-delay="300"><img class="parallax" data-speed="0.12" src="images/chair-detail.jpg" alt="Detail of a walnut chair with upholstered seat" loading="lazy" decoding="async"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 4. COLLECTIONS – 4 tiles (chair.jpg, bed.jpg, console.jpg, lounge-chair.jpg) ===== -->
+<section class="section section--sand">
+  <div class="container">
+    <div class="head">
+      <div>
+        <div class="eyebrow reveal">Our collections</div>
+        <h2 data-split>Pieces for the way<br>you live.</h2>
+      </div>
+      <a class="link-arrow reveal" href="collections/index.html">All collections <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="grid">
+    <a class="tile reveal" data-delay="0" href="collections/chairs/index.html" data-cursor="Explore">
+      <div class="media"><img src="images/chair.jpg" alt="Chairs by TATIYO" loading="lazy" decoding="async"></div>
+      <div class="tile__body">
+        <div><span class="tile__num">01</span><h3 class="tile__title">Chairs</h3></div>
+        <span class="tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6"/></svg></span>
+      </div>
+    </a>
+    <a class="tile reveal" data-delay="120" href="collections/beds/index.html" data-cursor="Explore">
+      <div class="media"><img src="images/bed.jpg" alt="Beds by TATIYO" loading="lazy" decoding="async"></div>
+      <div class="tile__body">
+        <div><span class="tile__num">02</span><h3 class="tile__title">Beds</h3></div>
+        <span class="tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6"/></svg></span>
+      </div>
+    </a>
+    <a class="tile reveal" data-delay="0" href="collections/console-tables/index.html" data-cursor="Explore">
+      <div class="media"><img src="images/console.jpg" alt="Console Tables by TATIYO" loading="lazy" decoding="async"></div>
+      <div class="tile__body">
+        <div><span class="tile__num">03</span><h3 class="tile__title">Console Tables</h3></div>
+        <span class="tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6"/></svg></span>
+      </div>
+    </a>
+    <a class="tile reveal" data-delay="120" href="collections/furniture/index.html" data-cursor="Explore">
+      <div class="media"><img src="images/lounge-chair.jpg" alt="Furniture by TATIYO" loading="lazy" decoding="async"></div>
+      <div class="tile__body">
+        <div><span class="tile__num">04</span><h3 class="tile__title">Furniture</h3></div>
+        <span class="tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6"/></svg></span>
+      </div>
+    </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5. STATS – numbers count up on scroll (data-count) ===== -->
+<section class="section" style="padding-block:clamp(60px,8vw,120px)">
+  <div class="container">
+    <div class="stats">
+      <div class="stat reveal"><span class="stat__num" data-count="1974">0</span><span class="stat__label">The year it began</span></div>
+      <div class="stat reveal" data-delay="120"><span class="stat__num" data-count="50" data-suffix="+">0</span><span class="stat__label">Years of craftsmanship</span></div>
+      <div class="stat reveal" data-delay="240"><span class="stat__num" data-count="4">0</span><span class="stat__label">Collections to explore</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 6. STORY – split section (wood-detail.jpg) ===== -->
+<section class="section" style="padding-top:0">
+  <div class="container split">
+    <div>
+      <div class="eyebrow reveal">Since 1974</div>
+      <h2 data-split>A story rooted<br>in making.</h2>
+      <p class="lead reveal" data-delay="200">An enduring journey built around furniture, material and the details that make a house feel like home.</p>
+      <a class="link-arrow reveal" data-delay="300" href="our-story/index.html">Discover our story <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="media reveal-img"><img class="parallax" data-speed="0.08" src="images/wood-detail.jpg" alt="Close-up of polished walnut grain on a chair arm" loading="lazy" decoding="async"></div>
+  </div>
+</section>
+
+<!-- ===== 7. CRAFTSMANSHIP – dark section (console.jpg) + 3 pillars ===== -->
+<section class="section section--dark">
+  <div class="container">
+    <div class="split split--reverse">
+      <div>
+        <div class="eyebrow reveal">The art of making</div>
+        <h2 data-split>Craftsmanship<br>in every detail.</h2>
+        <p class="lead reveal" data-delay="200">Explore the materials, forms and considered details behind the TATIYO approach.</p>
+        <a class="link-arrow reveal" data-delay="300" href="craftsmanship/index.html">Explore craftsmanship <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="media reveal-img"><img class="parallax" data-speed="0.08" src="images/console.jpg" alt="A slim walnut console table with a vase and branch" loading="lazy" decoding="async"></div>
+    </div>
+    <div class="pillars">
+      <div class="pillar reveal"><span class="pillar__n">01</span><h3>Form</h3><p>Balanced proportions and gentle curves that settle naturally into a room.</p></div>
+      <div class="pillar reveal" data-delay="120"><span class="pillar__n">02</span><h3>Material</h3><p>Natural wood and honest textiles chosen for warmth, character and longevity.</p></div>
+      <div class="pillar reveal" data-delay="240"><span class="pillar__n">03</span><h3>Detail</h3><p>The feel of a surface and the finish of an edge, considered until it is right.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 8. SELECTED PIECES – draggable rail (4 product cards) ===== -->
+<section class="section">
+  <div class="container head">
+    <div>
+      <div class="eyebrow reveal">Selected pieces</div>
+      <h2 data-split>Made to belong.</h2>
+    </div>
+    <div class="rail-controls reveal">
+      <button class="round" data-rail-prev aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M21 12H4M10 6l-6 6 6 6"/></svg></button>
+      <button class="round" data-rail-next aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6"/></svg></button>
+    </div>
+  </div>
+  <div class="rail-wrap">
+    <div class="rail" data-rail>
+      <a class="card" href="products/chair-study-01/index.html" data-cursor="View">
+        <div class="media"><img src="images/chair.jpg" alt="Chair study 01" loading="lazy" decoding="async"></div>
+        <div class="card__meta"><h3>Chair study 01</h3><span>Chairs</span></div>
+      </a>
+      <a class="card" href="products/bed-study-01/index.html" data-cursor="View">
+        <div class="media"><img src="images/bed.jpg" alt="Bed study 01" loading="lazy" decoding="async"></div>
+        <div class="card__meta"><h3>Bed study 01</h3><span>Beds</span></div>
+      </a>
+      <a class="card" href="products/console-study-01/index.html" data-cursor="View">
+        <div class="media"><img src="images/console.jpg" alt="Console study 01" loading="lazy" decoding="async"></div>
+        <div class="card__meta"><h3>Console study 01</h3><span>Console Tables</span></div>
+      </a>
+      <a class="card" href="products/lounge-study-01/index.html" data-cursor="View">
+        <div class="media"><img src="images/lounge-chair.jpg" alt="Lounge study 01" loading="lazy" decoding="async"></div>
+        <div class="card__meta"><h3>Lounge study 01</h3><span>Furniture</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 9. JOURNAL – 3 posts ===== -->
+<section class="section section--sand">
+  <div class="container">
+    <div class="head">
+      <div>
+        <div class="eyebrow reveal">Journal</div>
+        <h2 data-split>Notes on living<br>with design.</h2>
+      </div>
+      <a class="link-arrow reveal" href="journal/index.html">All stories <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="journal">
+    <a class="post reveal" data-delay="0" href="journal/living-with-wood/index.html" data-cursor="Read">
+      <div class="media"><img src="images/wood-detail.jpg" alt="Living with Wood" loading="lazy" decoding="async"></div>
+      <span class="post__tag">Material</span>
+      <h3>Living with Wood</h3>
+      <p>Material, warmth and the character of natural forms.</p>
+    </a>
+    <a class="post reveal" data-delay="120" href="journal/quiet-room/index.html" data-cursor="Read">
+      <div class="media"><img src="images/bed.jpg" alt="The Quiet Room" loading="lazy" decoding="async"></div>
+      <span class="post__tag">Interiors</span>
+      <h3>The Quiet Room</h3>
+      <p>Creating spaces that invite a slower pace.</p>
+    </a>
+    <a class="post reveal" data-delay="240" href="journal/seat-at-the-table/index.html" data-cursor="Read">
+      <div class="media"><img src="images/chair.jpg" alt="A Seat at the Table" loading="lazy" decoding="async"></div>
+      <span class="post__tag">Living</span>
+      <h3>A Seat at the Table</h3>
+      <p>The everyday ritual of gathering together.</p>
+    </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA BAND (background: images/room-light.jpg) ===== -->
+<section class="cta">
+  <div class="cta__bg"><img class="parallax" data-speed="0.1" src="images/room-light.jpg" alt="" loading="lazy" decoding="async"></div>
+  <div class="container">
+    <div class="eyebrow reveal">Start a conversation</div>
+    <h2 data-split>Find your piece<br>of TATIYO.</h2>
+    <p class="reveal" data-delay="150">For enquiries and further information, get in touch with our team.</p>
+    <a class="btn btn--light reveal" data-delay="250" href="contact/index.html">Make an enquiry <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer__top">
+    <div>
+      <p class="footer__tagline">Furniture with a legacy.</p>
+      <p style="margin-top:18px">An enduring journey since 1974.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <div class="footer__links">
+        <a href="collections/index.html">Collections</a>
+        <a href="our-story/index.html">Our Story</a>
+        <a href="craftsmanship/index.html">Craftsmanship</a>
+        <a href="journal/index.html">Journal</a>
+        <a href="contact/index.html">Contact</a>
+      </div>
+    </div>
+    <div>
+      <h4>Get in touch</h4>
+      <div class="footer__links">
+        <a href="mailto:sales@tatiyo.com">sales@tatiyo.com</a>
+        <a href="tel:+919099016688">+91 90990 16688</a>
+        <a href="https://wa.me/919099016688" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer__word" aria-hidden="true">TATIYO</div>
+  <div class="footer__bottom">
+    <span>&copy; <span data-year>2026</span> TATIYO. All rights reserved.</span>
+    <span>Furniture with a legacy. Since 1974.</span>
+  </div>
+</footer>
+
+<!-- ===== GLOBAL UI: scroll progress bar, back-to-top, page-transition curtain ===== -->
+<div class="progress" aria-hidden="true"></div>
+<button class="totop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M12 20V4M6 10l6-6 6 6"/></svg></button>
+<div class="curtain" aria-hidden="true"></div>
+<script src="assets/site.js"></script>
+</body>
+</html>
