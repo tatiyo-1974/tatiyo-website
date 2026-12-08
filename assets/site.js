@@ -435,16 +435,18 @@
     var EMAIL = 'sales@tatiyo.com';
     var status = form.querySelector('.form__status');
 
-    // Product page thi aavyo hoy to prefill
+    // Product page thi enquiry prefill
     try {
       var piece = new URLSearchParams(window.location.search).get('piece');
       if (piece) {
         var msg = form.querySelector('[name="message"]');
         var type = form.querySelector('[name="type"]');
-        if (msg && !msg.value) msg.value = 'Hello TATIYO team, I would like to enquire about ' + piece + '.';
+        if (msg && !msg.value) {
+          msg.value = 'Hello TATIYO team, I would like to enquire about ' + piece + '.';
+        }
         if (type) type.value = 'Product enquiry';
       }
-    } catch (e) { /* old browser – ignore */ }
+    } catch (e) {}
 
     function setInvalid(field, bad) {
       var wrap = field.closest('.field');
@@ -453,33 +455,86 @@
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      var name = form.elements.name, email = form.elements.email,
-          phone = form.elements.phone, type = form.elements.type, message = form.elements.message;
+
+      var name = form.elements.name;
+      var email = form.elements.email;
+      var phone = form.elements.phone;
+      var type = form.elements.type;
+      var message = form.elements.message;
 
       var okName = name.value.trim().length > 1;
       var okEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim());
       var okMsg = message.value.trim().length > 4;
-      setInvalid(name, !okName); setInvalid(email, !okEmail); setInvalid(message, !okMsg);
+
+      setInvalid(name, !okName);
+      setInvalid(email, !okEmail);
+      setInvalid(message, !okMsg);
 
       if (!(okName && okEmail && okMsg)) {
         status.textContent = 'Please check the highlighted fields.';
         return;
       }
 
-      var subject = 'TATIYO enquiry – ' + (type.value || 'General') + ' – ' + name.value.trim();
-      var text = 'Name: ' + name.value.trim() + '\n' +
-                 'Email: ' + email.value.trim() + '\n' +
-                 'Phone: ' + (phone.value.trim() || '-') + '\n' +
-                 'Type: ' + (type.value || '-') + '\n\n' + message.value.trim();
+      var subject = 'TATIYO enquiry – ' +
+        (type.value || 'General') + ' – ' + name.value.trim();
 
-      status.textContent = 'Thank you. Your email app is opening – just press send.';
-      window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text);
+      var body =
+        'Name: ' + name.value.trim() + '\n' +
+        'Email: ' + email.value.trim() + '\n' +
+        'Phone: ' + (phone.value.trim() || '-') + '\n' +
+        'Type: ' + (type.value || '-') + '\n\n' +
+        message.value.trim();
+
+      var mailtoUrl =
+        'mailto:' + EMAIL +
+        '?subject=' + encodeURIComponent(subject) +
+        '&body=' + encodeURIComponent(body);
+
+      // Mobile: native email application.
+      var isMobile =
+        /Android|iPhone|iPad|iPod|IEMobile|Opera Mini/i.test(navigator.userAgent) ||
+        (window.matchMedia &&
+         window.matchMedia('(pointer: coarse)').matches);
+
+      if (isMobile) {
+        status.textContent = 'Opening your email app...';
+        window.location.href = mailtoUrl;
+        return;
+      }
+
+      // Desktop: open a prefilled Gmail compose window.
+      var gmailUrl =
+        'https://mail.google.com/mail/?view=cm&fs=1' +
+        '&to=' + encodeURIComponent(EMAIL) +
+        '&su=' + encodeURIComponent(subject) +
+        '&body=' + encodeURIComponent(body);
+
+      var gmailTab = window.open(gmailUrl, '_blank');
+
+      if (gmailTab) {
+        try {
+          gmailTab.opener = null;
+        } catch (e) {}
+        status.textContent =
+          'Your enquiry is ready in Gmail. Please review and press Send.';
+      } else {
+        status.textContent = 'Pop-up blocked. ';
+        var link = document.createElement('a');
+        link.href = gmailUrl;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = 'Click here to open Gmail';
+        status.appendChild(link);
+      }
     });
 
-    // Typing karta j error hatavo
-    $$('input, textarea', form).forEach(function (f) { f.addEventListener('input', function () { setInvalid(f, false); }); });
+    // Typing karta error remove
+    $$('input, textarea', form).forEach(function (field) {
+      field.addEventListener('input', function () {
+        setInvalid(field, false);
+      });
+    });
   }
-
 
   /* ------------------------------------------------------------------------
      13. BOOT – badhu ahin thi chalu thay chhe
