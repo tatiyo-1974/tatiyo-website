@@ -22,20 +22,6 @@
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&display=swap"></noscript>
   <!-- Main stylesheet -->
   <link rel="stylesheet" href="../../assets/site.css">
-  <!-- Chair listing grid: fakt aa page mate. Travertine-background images (chair-img-nobg/). Image 4:5 ma j chhe, etle chair crop nathi thati. -->
-  <style>
-    .pc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(28px, 3vw, 52px) clamp(18px, 2.4vw, 40px); }
-    .pc { display: flex; flex-direction: column; }
-    .pc__img { aspect-ratio: 4 / 5; background: transparent; display: flex; align-items: center; justify-content: center; overflow: hidden; }
-    .pc__img img { width: 100%; height: 100%; object-fit: contain; padding: 4%; box-sizing: border-box; transition: transform 1.2s var(--ease); }
-    .pc:hover .pc__img img { transform: scale(1.04); }
-    .pc__body { display: flex; justify-content: center; align-items: center; gap: 14px; padding-top: 22px; flex-wrap: wrap; }
-    .pc__body h3 { font-size: clamp(22px, 2vw, 30px); }
-    .pc__btn { padding: 14px 24px; }
-    .pc-count { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); }
-    @media (max-width: 1024px) { .pc-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 560px) { .pc-grid { grid-template-columns: 1fr; } }
-  </style>
   <!-- .js class = animations on. 3 sec ma site.js na chale to .no-anim lage ane badhu dekhay (failsafe) -->
   <script>document.documentElement.className+=' js';setTimeout(function(){if(!window.__tatiyo)document.documentElement.className+=' no-anim'},3000)</script>
 </head>
@@ -88,56 +74,8 @@
   </div>
 </section>
 
-<!-- ===== ALL CHAIRS (images: chair-img/ folder). Enquire -> contact form ma message pre-fill (?piece=) ===== -->
-<section class="section section--sand" style="padding-top:clamp(60px,8vw,120px)">
-  <div class="container">
-    <div class="head"><div><div class="eyebrow reveal">The collection</div><h2 data-split>All chairs.</h2></div><span class="pc-count reveal">39 designs</span></div>
-    <div class="pc-grid">
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/1.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/2.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/3.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/4.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/5.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/6.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/7.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/8.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/9.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/10.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/11.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/12.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/13.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/14.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/15.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/16.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/17.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/18.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/19.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/20.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/21.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/22.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/23.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/24.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/25.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/26.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/27.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/29.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/30.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/31.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/32.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/33.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/34.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/35.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/36.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/37.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/38.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/scandinavian-oak-bar-stool.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-      <article class="pc reveal"><div class="pc__img"><img src="../../chair-img-nobg/sunlit-scandinavian-chair.png" alt="TATIYO chair" loading="lazy" decoding="async"></div><div class="pc__body"><a class="btn btn--ghost pc__btn" href="../../contact/index.html?piece=a%20chair">Enquire</a></div></article>
-    </div>
-  </div>
-</section>
-
 <!-- ===== FEATURED PIECE ===== -->
-<section class="section">
+<section class="section section--sand">
   <div class="container split">
     <div class="media reveal-img"><img class="parallax" data-speed="0.08" src="../../images/chair.jpg" alt="Chair study 01" loading="lazy" decoding="async"></div>
     <div>
@@ -150,7 +88,7 @@
 </section>
 
 <!-- ===== OTHER COLLECTIONS ===== -->
-<section class="section section--sand">
+<section class="section">
   <div class="container">
     <div class="head"><div><div class="eyebrow reveal">Continue exploring</div><h2 data-split>More collections.</h2></div></div>
     <div class="journal">
