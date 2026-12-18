@@ -570,3 +570,9 @@ h3 { font-size: clamp(24px, 2.4vw, 36px); line-height: 1.15; }
   .marquee__track { animation: none; }
   .loader { display: none; }
 }
+
+
+/* Our Story timeline: reserve enough space for the long Generations label. */
+@media (min-width: 1025px) {
+  .tl { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1.5fr); }
+}
