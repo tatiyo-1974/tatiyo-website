@@ -576,3 +576,17 @@ h3 { font-size: clamp(24px, 2.4vw, 36px); line-height: 1.15; }
 @media (min-width: 1025px) {
   .tl { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1.5fr); }
 }
+
+
+/* TATIYO geometric wordmark — scoped only to rendered brand-name text. */
+.tatiyo-wordmark {
+  display: inline-block;
+  font-family: 'Jost', 'Montserrat', 'Century Gothic', sans-serif;
+  font-size: inherit;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: .28em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.tatiyo-a { font: inherit; }
